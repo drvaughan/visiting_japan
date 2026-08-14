@@ -1,0 +1,14 @@
+{
+  "name": "Jappan — etiquette & phrases for Japan",
+  "short_name": "Jappan",
+  "description": "Situation-by-situation etiquette and common phrases for first-time visitors to Japan.",
+  "start_url": ".",
+  "scope": ".",
+  "display": "standalone",
+  "orientation": "portrait",
+  "background_color": "#faf7f2",
+  "theme_color": "#faf7f2",
+  "icons": [
+    { "src": "assets/icon.svg", "sizes": "any", "type": "image/svg+xml", "purpose": "any maskable" }
+  ]
+}

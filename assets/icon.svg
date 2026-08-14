@@ -1,0 +1,9 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 512 512" role="img" aria-label="Jappan">
+  <rect width="512" height="512" fill="#bf3b30"/>
+  <g fill="#faf7f2">
+    <path d="M96 150h320v34H96z"/>
+    <path d="M120 196h272v28H120z"/>
+    <path d="M140 224h40v192h-40zM332 224h40v192h-40z"/>
+    <path d="M180 268h152v26H180z"/>
+  </g>
+</svg>
