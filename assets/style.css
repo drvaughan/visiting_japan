@@ -44,6 +44,13 @@ body {
   padding: 0 18px;
 }
 
+/* Each route change moves focus here so screen readers announce the new view.
+   It's tabindex="-1", so Tab never lands on it and the ring only ever showed
+   as a box drawn round the whole page after navigating. */
+#view:focus {
+  outline: none;
+}
+
 /* ---------- top bar ---------- */
 
 .topbar {
