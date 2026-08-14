@@ -1,5 +1,5 @@
 /* Offline cache — the whole point of an app you'll use with no data roaming. */
-var CACHE = "jappan-v2";
+var CACHE = "visiting-japan-v1";
 var ASSETS = [
   "./",
   "index.html",

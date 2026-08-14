@@ -1,4 +1,4 @@
-# Jappan
+# Visiting Japan
 
 Etiquette and phrases for first-time visitors to Japan, organised by the situation
 you're actually standing in — airport, train platform, restaurant, taxi, onsen.

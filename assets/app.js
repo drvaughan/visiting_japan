@@ -176,11 +176,11 @@
     var s = bySlug[slug];
     if (s) {
       renderScenario(s);
-      document.title = s.title + " — Jappan";
+      document.title = s.title + " — Visiting Japan";
       backLink.hidden = false;
     } else {
       renderHome();
-      document.title = "Jappan — etiquette & phrases for your first trip to Japan";
+      document.title = "Visiting Japan — etiquette & phrases for your first trip";
       backLink.hidden = true;
     }
     window.scrollTo(0, 0);
