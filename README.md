@@ -20,9 +20,12 @@ python3 -m http.server 8000
 
 ## Deploying to GitHub Pages
 
-Push to GitHub, then **Settings → Pages → Source: Deploy from a branch**, and pick
-`main` / `/ (root)`. Everything uses relative paths and hash-based routing, so it
-works from a project subpath (`user.github.io/jappan/`) without configuration.
+[.github/workflows/deploy.yml](.github/workflows/deploy.yml) publishes the site on
+every push to `main`. It needs **Settings → Pages → Source: GitHub Actions** set
+once on the repo — with the default "Deploy from a branch" the workflow fails.
+
+Everything uses relative paths and hash-based routing, so it works from a project
+subpath (`drvaughan.github.io/visiting_japan/`) without configuration.
 
 The `.nojekyll` file stops GitHub running the content through Jekyll.
 
